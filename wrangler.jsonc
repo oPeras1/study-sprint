@@ -1,0 +1,19 @@
+{
+  "$schema": "node_modules/wrangler/config-schema.json",
+  "name": "study-sprint",
+  "main": "src/server.ts",
+  "workers_dev": false,
+  "routes": [{ "pattern": "cf.operas.pt", "custom_domain": true }],
+  "compatibility_date": "2026-06-11",
+  "compatibility_flags": ["nodejs_compat"],
+  "ai": { "binding": "AI", "remote": true },
+  "assets": {
+    "directory": "./public",
+    "not_found_handling": "single-page-application",
+    "run_worker_first": ["/agents/*"]
+  },
+  "durable_objects": {
+    "bindings": [{ "class_name": "ChatAgent", "name": "ChatAgent" }]
+  },
+  "migrations": [{ "new_sqlite_classes": ["ChatAgent"], "tag": "v1" }]
+}
