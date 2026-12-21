@@ -37,11 +37,16 @@ Open the address printed by Vite. The app and Durable Object run locally. The `A
 ```sh
 npm run check
 npm run build
-npm run deploy
 ```
 
-`npm run check` checks formatting, lint, and TypeScript. `npm run deploy` builds and publishes the frontend and Worker together. If you deploy to your own account, change the Worker name and custom domain in `wrangler.jsonc`. To use a `workers.dev` hostname, remove `routes` and set `workers_dev` to `true`.
+`npm run check` checks formatting, lint, and TypeScript.
+
+## Deploy
+
+The production demo at `cf.operas.pt` uses Cloudflare Workers Builds. The Study Sprint Worker is connected to [oPeras1/study-sprint](https://github.com/oPeras1/study-sprint) for automatic builds and deployments from GitHub.
+
+For a manual deployment, run `npm run deploy`. It builds the frontend and Worker with Vite, then deploys them with Wrangler. If you deploy to your own account, change the Worker name and custom domain in `wrangler.jsonc`. To use a `workers.dev` hostname, remove `routes` and set `workers_dev` to `true`.
 
 ## Credits and AI assistance
 
-The project uses the [Cloudflare Agents starter](https://github.com/cloudflare/agents-starter) as its base. See [PROMPTS.md](PROMPTS.md) for the actual user prompts and assignment context.
+The project uses the [Cloudflare Agents starter](https://github.com/cloudflare/agents-starter) as its base. See [PROMPTS.md](PROMPTS.md) for notes on AI assistance.

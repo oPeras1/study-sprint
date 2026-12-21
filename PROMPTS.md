@@ -21,3 +21,7 @@ I used Codex across the project.
 ## README
 
 > Write the README based on the code in this repo. Study Sprint is a React chat app that uses Workers AI to draft study plans and a Cloudflare Durable Object to remember them. Include the demo at `https://cf.operas.pt`, how to run it with Wrangler, and a quick test using a 30-minute SQL joins plan. The test should cover saving the plan, refreshing the page, and asking the chat to recall it.
+
+## Cloudflare automatic builds
+
+> I’ve connected the Study Sprint repository to Cloudflare Workers Builds. Update the README to explain how the app is built and deployed automatically from GitHub. Include the manual deployment command for anyone deploying from their own checkout.
